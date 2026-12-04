@@ -50,6 +50,18 @@ Desenvolvo ferramentas de engenharia reversa para jogos e Windows. Trabalho com 
       <a href="https://github.com/brunoo-code/aim-overlay-lab">Ver projeto</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>BNQQ Input Lab</h3>
+      <p>Telemetria de mouse por Raw Input em Win32/C++20 para estudar eventos e polling no desktop.</p>
+      <a href="https://github.com/brunoo-code/bnqq-input-lab">Ver projeto</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>BNQQ Netcode Lab</h3>
+      <p>Simulação determinística de tick rate, jitter, perda de pacotes e interpolação em Python.</p>
+      <a href="https://github.com/brunoo-code/bnqq-netcode-lab">Ver projeto</a>
+    </td>
+  </tr>
 </table>
 
 <table>
